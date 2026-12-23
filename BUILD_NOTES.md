@@ -8,3 +8,4 @@
   1024x1024 PNG, and kept a copy as `preview.png` in this directory.
 - Status: NOT submitted. Ready and waiting for the owner's confirmation
   before any submission.
+- Submission note (2026-12-23): owner confirmed submission; prepared as-is, no code change in this pass.
